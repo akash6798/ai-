@@ -1,0 +1,18 @@
+# Frontend & Framework
+next
+react
+react-dom
+
+# AI Integration
+groq-sdk
+
+# Authentication & Security
+jsonwebtoken
+bcryptjs
+
+# Database
+sqlite
+sqlite3
+
+# UI Icons
+lucide-react
